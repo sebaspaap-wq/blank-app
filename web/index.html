@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NOMAD — Premium Nicotine Gum | A better way forward.</title>
+  <meta name="description" content="NOMAD nicotine gum. Discreet, smokeless and designed for modern life. Obsidian 4 mg and Taupe 2 mg — 30 pieces per pack. 18+ only.">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="canonical" href="https://nomad-gum.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOMAD — A better way forward.">
+  <meta property="og:description" content="Premium nicotine gum. Discreet, smokeless, designed for modern life.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a09'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Helvetica,Arial' font-weight='300' font-size='34' fill='%23d6b98c'%3EN%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Jost:wght@300;400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero.webp" imagesrcset="assets/img/hero-sm.webp 800w, assets/img/hero.webp 1672w" imagesizes="100vw">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type": "Organization", "name": "NOMAD", "url": "https://nomad-gum.com/", "logo": "https://nomad-gum.com/assets/img/og.jpg"},
+      {"@type": "Product", "name": "NOMAD Obsidian — Nicotine Gum 4 mg", "image": "https://nomad-gum.com/assets/img/obsidian.webp", "brand": {"@type": "Brand", "name": "NOMAD"}, "description": "Nicotine gum, 4 mg, 30 pieces per pack.", "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": "12.95", "availability": "https://schema.org/InStock"}},
+      {"@type": "Product", "name": "NOMAD Taupe — Nicotine Gum 2 mg", "image": "https://nomad-gum.com/assets/img/taupe.webp", "brand": {"@type": "Brand", "name": "NOMAD"}, "description": "Nicotine gum, 2 mg, 30 pieces per pack.", "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": "12.95", "availability": "https://schema.org/InStock"}}
+    ]
+  }
+  </script>
+</head>
+<body class="is-locked">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ AGE GATE ============ -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate__bg" aria-hidden="true"></div>
+    <div class="gate__panel">
+      <p class="wordmark wordmark--lg" aria-hidden="true">NOMAD</p>
+      <h2 class="gate__title" id="gate-title">Are you 18 or older?</h2>
+      <p class="gate__text">NOMAD contains nicotine and is intended for adults who use nicotine. Please confirm your age to enter.</p>
+      <div class="gate__actions">
+        <button class="btn btn--gold" data-gate="yes">Yes, I'm 18+</button>
+        <button class="btn btn--ghost" data-gate="no">No</button>
+      </div>
+      <p class="gate__denied" hidden>Sorry — NOMAD is only available to adults aged 18 and over.</p>
+      <p class="gate__fine">This product contains nicotine, which is a highly addictive substance.</p>
+    </div>
+  </div>
+
+  <!-- ============ ANNOUNCEMENT ============ -->
+  <div class="announce" role="region" aria-label="Announcements">
+    <div class="announce__track">
+      <span>Free shipping on orders over €40</span><i aria-hidden="true">✦</i>
+      <span>Subscribe &amp; save 15% on every delivery</span><i aria-hidden="true">✦</i>
+      <span>Discreet packaging · Ships in 24h</span><i aria-hidden="true">✦</i>
+      <span>Free shipping on orders over €40</span><i aria-hidden="true">✦</i>
+      <span>Subscribe &amp; save 15% on every delivery</span><i aria-hidden="true">✦</i>
+      <span>Discreet packaging · Ships in 24h</span><i aria-hidden="true">✦</i>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="wordmark nav__logo" aria-label="NOMAD home">NOMAD</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top" class="is-active">Home</a>
+        <a href="#gum">The Gum</a>
+        <a href="#collection">Collection</a>
+        <a href="#story">Our Story</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" aria-label="Account" data-toast="Accounts are coming soon.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Open cart" data-open-cart>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="cart-btn__count" data-cart-count hidden>0</span>
+        </button>
+        <a href="#shop" class="btn btn--outline btn--sm nav__cta">Shop Now</a>
+        <button class="icon-btn nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#gum">The Gum</a>
+      <a href="#collection">Collection</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <picture class="hero__media">
+        <img src="assets/img/hero.webp" srcset="assets/img/hero-sm.webp 800w, assets/img/hero.webp 1672w" sizes="100vw" alt="NOMAD Obsidian and Taupe nicotine gum packs on a stone ledge in warm light" fetchpriority="high">
+      </picture>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__beam" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <p class="eyebrow" data-reveal>Nicotine Gum</p>
+        <h1 class="display hero__title" data-reveal data-split>A better<br>way forward.</h1>
+        <p class="lead" data-reveal>NOMAD nicotine gum helps you break free from old habits — with a premium experience, designed for modern life.</p>
+        <div class="hero__ctas" data-reveal>
+          <a href="#shop" class="btn btn--gold">Shop Now</a>
+          <a href="#gum" class="link-underline">Learn More</a>
+        </div>
+        <ul class="perks" data-reveal>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4.5-2-7-5.3-7-9.4C5 7 7.7 4.5 12 4c4.3.5 7 3 7 6.6 0 4.1-2.5 7.4-7 9.4z"/><path d="M12 20V9"/></svg>
+            <span>Discreet &amp;<br>smokeless</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 19 6v5.6c0 4.3-2.9 7.6-7 8.9-4.1-1.3-7-4.6-7-8.9V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+            <span>Premium<br>quality</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>
+            <span>Available in<br>2 strengths</span>
+          </li>
+        </ul>
+      </div>
+
+      <a href="#gum" class="hero__scroll" aria-label="Scroll to next section"><span></span></a>
+    </section>
+
+    <!-- ============ THE GUM ============ -->
+    <section class="gum" id="gum">
+      <div class="gum__media" data-reveal="fade">
+        <img src="assets/img/gum-macro.webp" alt="Pearl-white NOMAD gum pieces on dark marble" loading="lazy" width="560" height="480">
+      </div>
+      <div class="gum__copy">
+        <p class="eyebrow eyebrow--gold" data-reveal>The Gum</p>
+        <h2 class="display display--md" data-reveal>Small piece.<br>Big difference.</h2>
+        <p class="body" data-reveal>Each piece of NOMAD nicotine gum delivers a controlled dose, helping you stay focused, calm and in control — without the smoke.</p>
+        <a href="#collection" class="link-arrow" data-reveal>Discover the gum <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a>
+      </div>
+      <dl class="gum__stats" data-reveal>
+        <div><dt><span data-count="4">4</span> MG</dt><dd>For a stronger start.</dd></div>
+        <div><dt><span data-count="2">2</span> MG</dt><dd>For a lighter step.</dd></div>
+        <div><dt class="small-caps"><span data-count="30">30</span> Pieces</dt><dd>Per pack.</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="collection" id="collection">
+      <div class="collection__intro">
+        <p class="eyebrow eyebrow--dark" data-reveal>The Collection</p>
+        <h2 class="display display--md display--dark" data-reveal>Two colours.<br>One vision.</h2>
+        <p class="body body--dark" data-reveal>Choose the edition that fits your journey. Same premium quality. Same result.</p>
+        <a href="#shop" class="btn btn--black" data-reveal>Shop The Collection</a>
+      </div>
+
+      <div class="collection__products">
+        <article class="pcard" data-reveal>
+          <a href="#shop" class="pcard__img" data-pick="obsidian" aria-label="Shop Obsidian 4 mg">
+            <img src="assets/img/obsidian-sm.webp" alt="NOMAD Obsidian pack, black stone texture with brushed gold lid" loading="lazy" width="800" height="1200">
+            <img src="assets/img/detail-obsidian-sm.webp" alt="" class="pcard__alt" loading="lazy" width="800" height="533">
+          </a>
+          <h3 class="pcard__name">Obsidian</h3>
+          <p class="pcard__meta">4 MG · 30 Pieces</p>
+          <span class="swatch swatch--obsidian" aria-hidden="true"></span>
+          <button class="pcard__quick" data-add="obsidian">Quick add — €12.95</button>
+        </article>
+        <article class="pcard" data-reveal>
+          <a href="#shop" class="pcard__img" data-pick="taupe" aria-label="Shop Taupe 2 mg">
+            <img src="assets/img/taupe-sm.webp" alt="NOMAD Taupe pack, warm grey stone texture with brushed gold lid" loading="lazy" width="800" height="1200">
+            <img src="assets/img/detail-taupe-sm.webp" alt="" class="pcard__alt" loading="lazy" width="800" height="533">
+          </a>
+          <h3 class="pcard__name">Taupe</h3>
+          <p class="pcard__meta">2 MG · 30 Pieces</p>
+          <span class="swatch swatch--taupe" aria-hidden="true"></span>
+          <button class="pcard__quick" data-add="taupe">Quick add — €12.95</button>
+        </article>
+      </div>
+
+      <div class="collection__feature" data-reveal="fade">
+        <img src="assets/img/gum-still-sm.webp" alt="NOMAD Obsidian pack beside gum pieces on black marble" loading="lazy" width="800" height="1200">
+        <p class="collection__tag">Refined ingredients.<br>Clean taste.</p>
+      </div>
+    </section>
+
+    <!-- ============ SHOP / BUY BOX ============ -->
+    <section class="shop" id="shop">
+      <div class="container shop__grid">
+        <div class="shop__gallery" data-reveal="fade">
+          <div class="shop__stage">
+            <img src="assets/img/obsidian.webp" alt="Selected NOMAD pack" id="stage-img" width="1024" height="1536">
+          </div>
+          <div class="shop__thumbs" role="list">
+            <button role="listitem" class="is-active" data-thumb="pack" aria-label="Pack front"><img src="assets/img/obsidian-sm.webp" alt="" loading="lazy"></button>
+            <button role="listitem" data-thumb="detail" aria-label="Texture detail"><img src="assets/img/detail-obsidian-sm.webp" alt="" loading="lazy"></button>
+            <button role="listitem" data-thumb="case" aria-label="Open case"><img src="assets/img/case-open-sm.webp" alt="" loading="lazy"></button>
+            <button role="listitem" data-thumb="life" aria-label="Lifestyle"><img src="assets/img/night-obsidian-sm.webp" alt="" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div class="shop__panel">
+          <p class="eyebrow eyebrow--gold">Shop NOMAD</p>
+          <h2 class="display display--md"><span id="p-name">Obsidian</span> <em id="p-strength">4 mg</em></h2>
+          <p class="shop__price"><span id="p-price">€12.95</span> <s id="p-compare" hidden></s> <small id="p-unit">€0.43 / piece</small></p>
+          <p class="body" id="p-desc">The stronger start. Deep black stone finish, brushed-gold lid, 30 pieces of smooth, clean-tasting nicotine gum.</p>
+
+          <fieldset class="opt">
+            <legend>Edition <span id="opt-edition-label">Obsidian · 4 mg</span></legend>
+            <div class="opt__swatches">
+              <label class="sw"><input type="radio" name="edition" value="obsidian" checked><span class="sw__dot swatch--obsidian"></span><span class="sw__txt">Obsidian<br><small>4 mg</small></span></label>
+              <label class="sw"><input type="radio" name="edition" value="taupe"><span class="sw__dot swatch--taupe"></span><span class="sw__txt">Taupe<br><small>2 mg</small></span></label>
+              <label class="sw"><input type="radio" name="edition" value="ladder"><span class="sw__dot swatch--duo"></span><span class="sw__txt">Ladder Kit<br><small>3 + 3</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="opt" id="opt-qty">
+            <legend>Quantity</legend>
+            <div class="opt__packs">
+              <label class="pack"><input type="radio" name="packs" value="1" checked><span><b>1 pack</b><small>30 pieces</small></span></label>
+              <label class="pack"><input type="radio" name="packs" value="3"><span><b>3 packs</b><small>Save 10%</small></span><em class="pack__badge">Most popular</em></label>
+              <label class="pack"><input type="radio" name="packs" value="6"><span><b>6 packs</b><small>Save 20%</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="opt">
+            <legend>Purchase</legend>
+            <div class="opt__plans">
+              <label class="plan"><input type="radio" name="plan" value="sub" checked>
+                <span class="plan__body"><b>Subscribe &amp; save 15%</b><small>Delivered every 4 weeks. Skip or cancel anytime.</small></span>
+                <span class="plan__price" data-plan-price="sub">€11.01</span>
+              </label>
+              <label class="plan"><input type="radio" name="plan" value="once">
+                <span class="plan__body"><b>One-time purchase</b><small>Ships within 24 hours.</small></span>
+                <span class="plan__price" data-plan-price="once">€12.95</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button class="btn btn--gold btn--block" id="add-main">Add to cart — <span id="add-total">€11.01</span></button>
+
+          <ul class="assure">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>Free shipping over €40</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Secure checkout</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg>Discreet packaging</li>
+          </ul>
+
+          <details class="mini-acc">
+            <summary>Ingredients &amp; use</summary>
+            <p>Each piece contains 4 mg (Obsidian) or 2 mg (Taupe) nicotine. Chew slowly until the taste becomes strong, then rest the piece between cheek and gum. Repeat for about 30 minutes. Always read the leaflet inside the pack.</p>
+          </details>
+          <details class="mini-acc">
+            <summary>Shipping &amp; returns</summary>
+            <p>Orders placed before 16:00 ship the same day. Unopened packs can be returned within 30 days.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CRAFT / CASE ============ -->
+    <section class="craft" id="craft">
+      <div class="craft__media" data-reveal="fade">
+        <img src="assets/img/case-open.webp" alt="Open NOMAD case with brushed gold interior engraved 'Not a cigarette pack. A lifestyle essential.'" loading="lazy" width="1536" height="1024">
+      </div>
+      <div class="craft__copy">
+        <p class="eyebrow eyebrow--gold" data-reveal>The Case</p>
+        <blockquote class="display display--md craft__quote" data-reveal>Not a cigarette pack.<br><em>A lifestyle essential.</em></blockquote>
+        <ul class="craft__list">
+          <li data-reveal><span>01</span><div><b>Brushed gold lid</b><p>A hinged, warm-metal top that opens with a quiet, satisfying click.</p></div></li>
+          <li data-reveal><span>02</span><div><b>Stone-textured shell</b><p>Every pack carries its own fault line — no two look exactly alike.</p></div></li>
+          <li data-reveal><span>03</span><div><b>Made to be seen</b><p>On the table, next to your keys and your phone. Never hidden away.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="journey" id="story">
+      <div class="journey__media">
+        <img src="assets/img/sunset.webp" srcset="assets/img/sunset-sm.webp 800w, assets/img/sunset.webp 1103w" sizes="(min-width: 960px) 70vw, 100vw" alt="Two NOMAD packs on marble overlooking the sea at sunset" loading="lazy" width="1103" height="793">
+        <div class="journey__veil" aria-hidden="true"></div>
+        <div class="journey__copy">
+          <p class="eyebrow" data-reveal>Your Journey</p>
+          <h2 class="display display--md" data-reveal>Less smoking.<br>More living.</h2>
+          <p class="body" data-reveal>NOMAD is more than nicotine gum.<br>It's a choice for a healthier, freer you.</p>
+          <a href="#shop" class="btn btn--gold btn--sm" data-reveal data-pick="ladder">Start Today</a>
+        </div>
+      </div>
+      <aside class="ladder" aria-labelledby="ladder-title">
+        <p class="eyebrow eyebrow--gold" id="ladder-title">The 90 Day Ladder</p>
+        <ol class="ladder__steps">
+          <li class="is-active" tabindex="0" data-step="0">
+            <span class="ladder__dot ladder__dot--obsidian"></span>
+            <span class="ladder__when">Weeks 1–6</span>
+            <span class="ladder__mg">4 MG</span>
+          </li>
+          <li tabindex="0" data-step="1">
+            <span class="ladder__dot ladder__dot--taupe"></span>
+            <span class="ladder__when">Weeks 7–12</span>
+            <span class="ladder__mg">2 MG</span>
+          </li>
+          <li tabindex="0" data-step="2">
+            <span class="ladder__dot ladder__dot--free"></span>
+            <span class="ladder__when">Day 90</span>
+            <span class="ladder__mg">0 MG</span>
+          </li>
+        </ol>
+        <p class="ladder__note" aria-live="polite">Start with Obsidian. Build steady days.</p>
+        <div class="ladder__bar"><span></span></div>
+        <button class="btn btn--outline btn--sm btn--block" data-pick="ladder">Get the Ladder Kit — €64.95</button>
+      </aside>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="container gallery__head">
+        <p class="eyebrow eyebrow--gold">Wherever you go</p>
+        <h2 class="display display--md" id="gallery-title">The NOMAD moment.</h2>
+      </div>
+      <div class="gallery__rail" tabindex="0" aria-label="Lifestyle gallery, scroll horizontally">
+        <figure class="g g--tall"><img src="assets/img/night-obsidian-sm.webp" alt="Hand holding NOMAD Obsidian at an evening event" loading="lazy"></figure>
+        <figure class="g g--wide"><img src="assets/img/terrace.webp" alt="NOMAD packs on a stone terrace above the sea" loading="lazy"></figure>
+        <figure class="g g--tall"><img src="assets/img/night-taupe-sm.webp" alt="Hand holding NOMAD Taupe at an evening event" loading="lazy"></figure>
+        <figure class="g g--wide"><img src="assets/img/duo-marble.webp" alt="NOMAD Obsidian and Taupe on reflective marble" loading="lazy"></figure>
+        <figure class="g g--wide"><img src="assets/img/detail-taupe.webp" alt="Close-up of the gold NOMAD lettering on the Taupe pack" loading="lazy"></figure>
+      </div>
+      <div class="container gallery__foot">
+        <p>Share yours with <b>#WanderNOMAD</b></p>
+        <div class="gallery__arrows">
+          <button class="icon-btn icon-btn--ring" data-rail="-1" aria-label="Scroll gallery left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10 7l-5 5 5 5"/></svg></button>
+          <button class="icon-btn icon-btn--ring" data-rail="1" aria-label="Scroll gallery right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 7l5 5-5 5"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq__grid">
+        <div>
+          <p class="eyebrow eyebrow--gold" data-reveal>FAQ</p>
+          <h2 class="display display--md" data-reveal>Good questions.</h2>
+          <p class="body" data-reveal>Can't find what you're looking for? Write to <a class="link-underline" href="mailto:hello@nomad-gum.com">hello@nomad-gum.com</a></p>
+        </div>
+        <div class="faq__list">
+          <details data-reveal>
+            <summary>Which strength should I choose?</summary>
+            <p>Obsidian (4 mg) is made for a stronger start; Taupe (2 mg) is the lighter step. Many people begin with Obsidian and move to Taupe — that's exactly what the Ladder Kit is for. If you're unsure, ask your pharmacist or doctor.</p>
+          </details>
+          <details data-reveal>
+            <summary>How do I use NOMAD gum?</summary>
+            <p>Chew slowly until the taste becomes strong, then park the piece between your cheek and gum. When the taste fades, chew again. One piece lasts about 30 minutes. Don't exceed the maximum daily amount stated on the leaflet.</p>
+          </details>
+          <details data-reveal>
+            <summary>How does the subscription work?</summary>
+            <p>You save 15% on every order and we deliver every 4 weeks. Change your edition, skip a delivery or cancel anytime from your account — no commitments.</p>
+          </details>
+          <details data-reveal>
+            <summary>How fast is shipping?</summary>
+            <p>Orders placed before 16:00 on weekdays ship the same day in plain, discreet packaging. Shipping is free on orders over €40.</p>
+          </details>
+          <details data-reveal>
+            <summary>Who can buy NOMAD?</summary>
+            <p>NOMAD is for adults aged 18+ who already use nicotine. It is not suitable for non-smokers, minors, or during pregnancy or breastfeeding without medical advice.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="join">
+      <img src="assets/img/duo-marble-sm.webp" alt="" class="join__bg" loading="lazy" aria-hidden="true">
+      <div class="join__veil" aria-hidden="true"></div>
+      <div class="container join__inner">
+        <p class="eyebrow eyebrow--gold" data-reveal>The NOMAD List</p>
+        <h2 class="display display--md" data-reveal>10% off your first order.</h2>
+        <p class="body" data-reveal>Early access to new editions, private offers and nothing you don't need.</p>
+        <form class="join__form" data-reveal novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="btn btn--gold" type="submit">Join</button>
+        </form>
+        <p class="join__msg" aria-live="polite"></p>
+        <p class="join__fine">By joining you confirm you are 18+. Unsubscribe anytime.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <p class="footer__label">Nicotine Gum</p>
+      <a href="#top" class="wordmark footer__logo" aria-label="Back to top">NOMAD</a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#faq">Shipping</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:hello@nomad-gum.com">Contact</a>
+        <a href="https://instagram.com" class="icon-btn" aria-label="Instagram" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg>
+        </a>
+        <a href="https://tiktok.com" class="icon-btn" aria-label="TikTok" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.4 2.6 2.1 4.2 4.5 4.4"/></svg>
+        </a>
+      </nav>
+    </div>
+    <div class="container footer__legal">
+      <p class="warning"><b>Warning:</b> This product contains nicotine, which is a highly addictive substance. For adults 18+ only. Keep out of reach of children. Not recommended during pregnancy.</p>
+      <p class="footer__copy">© <span data-year>2026</span> NOMAD. All rights reserved. · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Imprint</a></p>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY MOBILE BUY BAR ============ -->
+  <div class="buybar" aria-hidden="true">
+    <img src="assets/img/obsidian-sm.webp" alt="">
+    <div><b>NOMAD</b><small>From €11.01 with subscription</small></div>
+    <a href="#shop" class="btn btn--gold btn--sm" tabindex="-1">Shop</a>
+  </div>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="drawer-scrim" data-close-cart hidden></div>
+  <aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <header class="drawer__head">
+      <h2 id="cart-title">Your bag <span data-cart-count-text></span></h2>
+      <button class="icon-btn" aria-label="Close cart" data-close-cart>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <div class="ship">
+      <p class="ship__text" data-ship-text>You're €40.00 away from free shipping</p>
+      <div class="ship__bar"><span data-ship-bar></span></div>
+    </div>
+    <ul class="drawer__items" data-cart-items></ul>
+    <div class="drawer__empty" data-cart-empty>
+      <p>Your bag is empty.</p>
+      <a href="#shop" class="btn btn--outline btn--sm" data-close-cart>Discover NOMAD</a>
+    </div>
+    <div class="upsell" data-upsell hidden>
+      <p class="upsell__label">Complete your ladder</p>
+      <div class="upsell__item">
+        <img src="" alt="" data-upsell-img>
+        <div><b data-upsell-name></b><small data-upsell-meta></small></div>
+        <button class="btn btn--outline btn--sm" data-upsell-add>Add — €12.95</button>
+      </div>
+    </div>
+    <footer class="drawer__foot">
+      <div class="drawer__row"><span>Subtotal</span><b data-cart-subtotal>€0.00</b></div>
+      <div class="drawer__row drawer__row--muted"><span>Shipping</span><span data-cart-ship>Calculated at checkout</span></div>
+      <button class="btn btn--gold btn--block" data-checkout>Checkout</button>
+      <p class="drawer__fine">Secure checkout · 18+ age verification at delivery</p>
+    </footer>
+  </aside>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
